@@ -13,7 +13,10 @@ import { localesFor, postSlugs } from "@/lib/content";
 import { organizationLd } from "@/lib/seo";
 import "../globals.css";
 
-export const metadata: Metadata = { metadataBase: new URL(siteUrl) };
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
+  icons: { icon: "/icon.svg", apple: "/icon.svg" },
+};
 export const viewport: Viewport = { themeColor: "#f4f0e8" };
 export const dynamicParams = false;
 export const generateStaticParams = () => routing.locales.map((locale) => ({ locale }));

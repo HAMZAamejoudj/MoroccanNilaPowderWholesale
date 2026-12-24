@@ -38,7 +38,7 @@ export default async function Home({ params }: LP) {
       {/* 01 Hero */}
       <section className="border-b border-line lg:grid lg:min-h-[min(46rem,calc(100vh-4.75rem))] lg:grid-cols-[1.12fr_1fr]">
         <div className="flex flex-col justify-center px-[clamp(1.25rem,4vw,3.5rem)] py-14 lg:py-16 lg:ps-[max(clamp(1.25rem,4vw,3.5rem),calc((100vw-82rem)/2+3.5rem))]">
-          <h1 className="h-xl max-w-[15ch]">{t("h1a")}<span className="mt-[.35em] block text-[.52em] leading-[1.25] font-medium text-mineral" style={{ color: "#476789" }}>{t("h1b")}</span></h1>
+          <h1 className="h-xl max-w-[15ch]">{t("h1a")}{" "}<span className="mt-[.35em] block text-[.52em] leading-[1.25] font-medium text-mineral" style={{ color: "#476789" }}>{t("h1b")}</span></h1>
           <p className="lead mt-7 max-w-xl">{t("intro")}</p>
           <div className="mt-9 flex flex-wrap gap-3">
             <Link href="/products" className="btn btn-solid">{t("ctaProducts")}</Link>

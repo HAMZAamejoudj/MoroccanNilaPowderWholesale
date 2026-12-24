@@ -4,8 +4,8 @@
  * experience, countries, partners, purity and certificates are deliberately NOT here:
  * see docs/research/EXISTING-WEBSITE-AUDIT.md.
  */
-export const siteUrl = "https://www.moroccannilapowderwholesale.com";
-export const allowIndexing = process.env.ALLOW_INDEXING === "true";
+export const siteUrl = "https://moroccannilapowderwholesale.com";
+export const allowIndexing = process.env.ALLOW_INDEXING !== "false";
 
 export const business = {
   name: "Moroccan Nila Powder Wholesale",

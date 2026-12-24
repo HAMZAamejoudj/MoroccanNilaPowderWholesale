@@ -16,7 +16,7 @@ export function ProductIndex({ filters = false, heading = "h3" }: { filters?: bo
           <li key={p.slug} data-family={p.family} className="border-b border-line">
             <Link href={`/products/${p.slug}`} className="group grid items-center gap-x-8 gap-y-3 py-6 sm:grid-cols-[9rem_1fr] lg:grid-cols-[11rem_1.1fr_1.2fr_auto]">
               <span className="block aspect-[4/3] overflow-hidden bg-nila">
-                {im ? <Image src={im.src} width={im.w} height={im.h} alt="" sizes="(min-width: 640px) 11rem, 100vw" className="size-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                {im ? <Image src={im.src} width={im.w} height={im.h} alt={t(`product.${p.slug}.name`)} sizes="(min-width: 640px) 11rem, 100vw" className="size-full object-cover transition-transform duration-500 group-hover:scale-105" />
                   : <span className="grid size-full place-items-center text-4xl font-semibold text-white" aria-hidden>{p.no}</span>}
               </span>
               <span>

@@ -5,7 +5,7 @@ import fs from "node:fs";
 import { chromium } from "playwright-core";
 
 const BASE = process.env.BASE_URL ?? "http://localhost:3000";
-const SITE = "https://www.moroccannilapowderwholesale.com";
+const SITE = "https://moroccannilapowderwholesale.com";
 const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : { channel: "chrome" });
 const fails = [];
 const results = [];
