@@ -57,6 +57,20 @@ export default async function Home({ params }: LP) {
         </div>
       </section>
 
+      {/* Video showcase */}
+      <section className="border-t border-line bg-soft">
+        <div className="wrap section grid items-center gap-10 lg:grid-cols-[1.2fr_1fr] lg:gap-16">
+          <div className="overflow-hidden border border-line bg-nila">
+            <video src="/videos/nila-showcase.mp4" autoPlay loop muted playsInline preload="metadata" aria-label={t("video.alt")} className="block aspect-video w-full object-cover" />
+          </div>
+          <div>
+            <h2 className="h-lg">{t("video.title")}</h2>
+            <p className="lead mt-5">{t("video.text")}</p>
+            <p className="mt-7"><Link href="/products/nila-powder" className="btn btn-line">{t("video.link")}</Link></p>
+          </div>
+        </div>
+      </section>
+
       {/* 03 Stone to powder */}
       <section className="border-y border-line bg-white">
         <div className="wrap section">
